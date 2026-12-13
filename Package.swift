@@ -3,6 +3,7 @@
 
 import PackageDescription
 
+/// The package definition.
 let package = Package(
     name: "SQLiteWrapper",
     products: [
@@ -10,7 +11,7 @@ let package = Package(
         .library(
             name: "CSQLite",
             targets: ["CSQLite"]
-        ),
+        )
     ],
     targets: [
         // Targets are the basic building blocks of a package, defining a module or a test suite.
@@ -19,6 +20,6 @@ let package = Package(
             name: "CSQLite",
             pkgConfig: "sqlite3",
             providers: [.apt(["libsqlite3-dev"]), .brew(["sqlite3"])]
-        ),
+        )
     ]
 )
